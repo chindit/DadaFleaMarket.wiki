@@ -27,6 +27,14 @@ Existing subpath are listed here:
 
 These elements will be detailed in the following lines.
 
+> **NOTE**
+> 
+> You can use */global* instead of */town*, */category* or */town/category*.  Use the same parameters as used in subpath.
+> Example: 
+> ```
+> yourdomain/api/global?category=Cars&town=Washington&key=YOUR_API_KEY
+> ```
+
 ----------
 
 Standard API response.
@@ -62,6 +70,7 @@ A query should look like this:
 yourdomain/api/town?town=Bruxelles&key=you_api_key
 ```
 > **NOTE** 
+>
 > If the number of Adverts exceed 10, only the 10 first results will be returned.  To get next Adverts, just add the parameter *page=X* to your query.  To help you, each response from the API will indicate you how many Adverts were found and how many pages are available.  These elements are located in `$response['data']['nbResults']` and `$response['data']['nbPages']` .
 
 ####Searching for a category
@@ -113,6 +122,7 @@ Modifying an Advert is really easy.  Just call */modify* by *POST* and add these
 
 You can add a lot of arguments to your query to modify existing Advert.  Arguments are the same as for creating an Advert (see above for a list).  Every value given will overwrite curent data, except for *town*, *category* and *image*.  For these particular elements, given data will be **added** to existing one.  If you want to remove an element, please continue reading this wonderful documentation, explanation are a bit below. ;)
 > **NOTE**
+> 
 > Limit of 3 pictures is still active, even when modifying an Advert.  If you try to add 2 images to and Advert which already contains 2 or 3 pictures, you will receive an error.
 
 Deleting elements
