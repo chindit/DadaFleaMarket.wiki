@@ -106,7 +106,7 @@ Following parameters are **mandatory**
  - `category` : String|int|array : can be a simple category identifier (it's ID or Name) or be a *numeric* array of Category identifier
 
 Optional parameters:
- - `image` : this parameter is a bit spetial.  In fact, you can add up to 3 pictures to your advert, no matter their name.  They can be called `image`, `picture` or even `iLovePHP`, your pictures will be processed normally.
+ - `image` : this parameter is a bit special.  In fact, you can add up to 3 pictures to your advert, no matter their name.  They can be called `image`, `picture` or even `iLovePHP`, your pictures will be processed normally.
  
  You will receive your newly generated Advert as return value.
 
