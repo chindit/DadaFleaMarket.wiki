@@ -138,4 +138,22 @@ If you want to delete just some elemets, you can use one or more of the followin
  - `town` : String|Array : name of a City or array of names.  Same as for Category : requesting suppression of a non-existant town will not trigger any error.
  - `image` : String|Array : name of a picture or array of names.  You can get the names of Advert's images by simply requesting this Advert to the API.  Same as previous, wrong name will not trigger any error.
  
+Creating/modifying a Category
+----------
+
+> *WARNING* : This functionnality is *reserved to admins*.  You *must* have _ROLE_ADMIN_ to use this part of the API.
+
+To create/modify/delete a Category, call subpath _/api/admin/category_ by *POST*
+You must send your key via «key» parameter.
+
+If you want to _create_ a new Category, just send _title_ and _description_ parameters and your category will be created.
+
+> *NOTE* Title of Categories must be unique.  You will receive an error if a Category with the same name already exists.
+
+If you want to _modify_ a Category, send a _category_ parameter with the *ID* (not title) of the Category you want to edit.  You may also submit a _title_ and/or _description_ parameter with the new value you want to set.
+
+If you want to _delete_ a Category, just send the _category_ parameter with the *ID* of the Category.
+
+> *WARNING* : Deleting a Category will delete *ALL* Adverts belonging to this category without asking confirmation.  Think twice before doing that!
+
 Well… that's all folks.  Thanks for reading this doc :)
